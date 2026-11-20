@@ -5,99 +5,121 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".paymentactivity">
+    tools:context=".Payment">
 
     <ImageView
         android:id="@+id/imageView3"
-        android:layout_width="439dp"
-        android:layout_height="819dp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
         android:src="@drawable/untitled_design"
-        tools:layout_editor_absoluteX="-25dp"
-        tools:layout_editor_absoluteY="-59dp"
-        tools:ignore="ContentDescription,MissingConstraints,VisualLintBounds" />
-
-    <ImageView
-        android:id="@+id/imageView5"
-        android:layout_width="88dp"
-        android:layout_height="129dp"
-        android:src="@drawable/gcash_and_the_nightshift_generation"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="325dp"
-        tools:ignore="ContentDescription,MissingConstraints" />
-
-    <ImageView
-        android:id="@+id/imageView6"
-        android:layout_width="97dp"
-        android:layout_height="127dp"
-        android:src="@drawable/new_logo_paypal__paypal___fuseproject__la_"
-        tools:layout_editor_absoluteX="-9dp"
-        tools:layout_editor_absoluteY="429dp"
-        tools:ignore="ContentDescription,MissingConstraints,VisualLintBounds" />
-
-    <ImageView
-        android:id="@+id/imageView7"
-        android:layout_width="127dp"
-        android:layout_height="87dp"
-        android:src="@drawable/screenshot_2026_10_07_143418"
-        tools:layout_editor_absoluteX="-24dp"
-        tools:layout_editor_absoluteY="556dp"
-        tools:ignore="ContentDescription,MissingConstraints,VisualLintBounds" />
-
-    <Button
-        android:id="@+id/button"
-        android:layout_width="161dp"
-        android:layout_height="44dp"
-        android:shadowColor="#DB1111"
-        android:text="pay with gcash"
-        android:textColor="#CC2121"
-        tools:ignore="HardcodedText,MissingConstraints,TextContrastCheck,TextSizeCheck,TouchTargetSizeCheck"
-        tools:layout_editor_absoluteX="88dp"
-        tools:layout_editor_absoluteY="359dp" />
-
-    <Button
-        android:id="@+id/button2"
-        android:layout_width="165dp"
-        android:layout_height="52dp"
-        android:shadowColor="#D01616"
-        android:text="pay using paypal"
-        android:textColor="#CE1111"
-        android:textColorHighlight="#D90F0F"
-        android:textColorHint="#D11616"
-        android:textColorLink="#DE1313"
-        tools:ignore="HardcodedText,MissingConstraints,TextContrastCheck,TextSizeCheck,TextSizeCheck"
-        tools:layout_editor_absoluteX="89dp"
-        tools:layout_editor_absoluteY="465dp" />
-
-    <Button
-        android:id="@+id/button3"
-        android:layout_width="163dp"
-        android:layout_height="50dp"
-        android:shadowColor="#D12323"
-        android:text="scan with qr code"
-        android:textColor="#CC2020"
-        android:textColorHighlight="#B42121"
-        tools:ignore="HardcodedText,MissingConstraints,TextContrastCheck,TextSizeCheck"
-        tools:layout_editor_absoluteX="88dp"
-        tools:layout_editor_absoluteY="575dp" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="ContentDescription,VisualLintBounds" />
 
     <ImageView
         android:id="@+id/imageView13"
-        android:layout_width="228dp"
-        android:layout_height="200dp"
+        android:layout_width="160dp"
+        android:layout_height="140dp"
+        android:layout_marginTop="24dp"
         android:src="@drawable/black_and_white_corporate_mb_initial_logo__1__removebg_preview__3_"
-        tools:layout_editor_absoluteX="-24dp"
-        tools:layout_editor_absoluteY="-1dp"
-        tools:ignore="ContentDescription,MissingConstraints,VisualLintBounds" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="ContentDescription,VisualLintBounds" />
 
     <TextView
         android:id="@+id/textView14"
-        android:layout_width="145dp"
-        android:layout_height="64dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
         android:text="WELCOME!"
         android:textColor="#DE1818"
-        android:textColorHighlight="#C11818"
         android:textSize="24sp"
-        tools:ignore="HardcodedText,MissingConstraints,TextSizeCheck"
-        tools:layout_editor_absoluteX="133dp"
-        tools:layout_editor_absoluteY="216dp" />
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView13"
+        tools:ignore="HardcodedText,TextSizeCheck" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="32dp"
+        android:src="@drawable/gcash_and_the_nightshift_generation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView14"
+        tools:ignore="ContentDescription" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="32dp"
+        android:shadowColor="#DB1111"
+        android:text="pay with gcash"
+        android:textColor="#CC2121"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imageView5"
+        app:layout_constraintTop_toTopOf="@+id/imageView5"
+        tools:ignore="HardcodedText,TextContrastCheck,TextSizeCheck,TouchTargetSizeCheck" />
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="24dp"
+        android:src="@drawable/new_logo_paypal__paypal___fuseproject__la_"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView5"
+        tools:ignore="ContentDescription,VisualLintBounds" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="32dp"
+        android:shadowColor="#D01616"
+        android:text="pay using paypal"
+        android:textColor="#CE1111"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView6"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imageView6"
+        app:layout_constraintTop_toTopOf="@+id/imageView6"
+        tools:ignore="HardcodedText,TextContrastCheck,TextSizeCheck" />
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="24dp"
+        android:src="@drawable/screenshot_2026_10_07_143418"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView6"
+        tools:ignore="ContentDescription,VisualLintBounds" />
+
+    <Button
+        android:id="@+id/button3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="32dp"
+        android:shadowColor="#D12323"
+        android:text="scan with qr code"
+        android:textColor="#CC2020"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView7"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imageView7"
+        app:layout_constraintTop_toTopOf="@+id/imageView7"
+        tools:ignore="HardcodedText,TextContrastCheck,TextSizeCheck" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
