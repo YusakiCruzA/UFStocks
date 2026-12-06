@@ -4,6 +4,7 @@ import android.os.Bundle;
 import android.widget.Button;
 import android.app.AlertDialog;
 import android.content.Intent;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -39,9 +40,11 @@ public class Menu extends AppCompatActivity {
                 .setTitle("Credits").setMessage("Developed by the UFStocks group.")
                 .setPositiveButton("OK", null).show();});
 
-        Button reserve = findViewById(R.id.buttonReserve);
-        reserve.setOnClickListener(v -> { Intent intent = new Intent(Menu.this,CruzReserve.class);
-                                   startActivity(intent);});
+        TextView reserve = findViewById(R.id.textView11);
+        if (reserve != null) {
+            reserve.setOnClickListener(v -> { Intent intent = new Intent(Menu.this,CruzReserve.class);
+                                       startActivity(intent);});
+        }
 
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
