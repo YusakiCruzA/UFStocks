@@ -1,4 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <string name="app_name">UFStocks</string>
     <string name="todo">TODO</string>
     <string name="pay_with_gcash">pay with gcash</string>
@@ -8,4 +10,21 @@
     <string name="pay_with_paypal">Pay with paypal</string>
     <string name="aa">TODO</string>
     <string name="bg1">TODO</string>
+
+    <string name="logo_description">UF Stocks logo</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="about">About</string>
+    <string name="news">News</string>
+    <string name="credits">Credits</string>
+    <string name="welcome_to">Welcome to</string>
+    <string name="uf_stocks">UF Stocks!</string>
+    <string name="description_line1">Here, you can check which</string>
+    <string name="description_line2">uniforms are in stock and</string>
+    <string name="description_line3">easily reserve them.</string>
+    <string name="notification_line1">Shortly after, we will send</string>
+    <string name="notification_line2">a notification about the</string>
+    <string name="notification_line3">pick up and payment details.</string>
+    <string name="reserve_now">RESERVE NOW!</string>
+    <string name="account">Account</string>
+
 </resources>
